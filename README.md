@@ -8,10 +8,10 @@ My2doList 是一款适用于 Android 和 Windows 的待办应用。你可以用�
 
 [下载最新正式版](https://github.com/notbringmeaway/My2doList-updates/releases/latest) · [查看历史版本](https://github.com/notbringmeaway/My2doList-updates/releases)
 
-| 平台 | v0.6.4 安装包 | 首次安装 |
+| 平台 | v0.6.5 安装包 | 首次安装 |
 | --- | --- | --- |
-| Android 8.0 及以上 | [下载 APK](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.6.4/My2doList-0.6.4.apk) | 在手机上打开 APK，按系统提示确认安装。 |
-| Windows 64 位（x64） | [下载 EXE](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.6.4/My2doList-0.6.4.exe) | 运行 EXE，安装后从桌面或开始菜单启动。 |
+| Android 8.0 及以上 | [下载 APK](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.6.5/My2doList-0.6.5.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| Windows 64 位（x64） | [下载 EXE](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.6.5/My2doList-0.6.5.exe) | 运行 EXE，安装后从桌面或开始菜单启动。 |
 
 已有旧版时，直接在应用中更新即可。**请勿先卸载旧版或清除应用数据**，以免丢失仅保存在本机的任务和备份。下载和更新均无需登录 GitHub，也无需手动下载 `update.json`。
 
@@ -121,6 +121,7 @@ My2doList 是一款适用于 Android 和 Windows 的待办应用。你可以用�
 
 | 版本 | 主要变化 |
 | --- | --- |
+| [v0.6.5](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.5) | 每天首次启动播放小花与纸飞机，当天再次启动播放铅笔。后台切回或最小化后恢复不重播。可在「外观与偏好」中关闭或重播。 |
 | [v0.6.4](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.4) | 修复手机端拖动四象限卡片时高度异常、标题消失和日期竖排的问题。 |
 | [v0.6.3](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.3) | 四象限支持独立滚动、拖拽排序、手动固定及恢复智能判断。 |
 | [v0.6.2](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.2) | 新增多重提醒、每周提醒和通知预览，改进手机时间线刻度。 |

@@ -6,12 +6,12 @@ My2doList 是一款适用于 Android 和 Windows 的待办应用。你可以用�
 
 ## 下载与安装
 
-[查看 v0.7.0 发行说明](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.7.0) · [最新正式版](https://github.com/notbringmeaway/My2doList-updates/releases/latest) · [历史版本](https://github.com/notbringmeaway/My2doList-updates/releases)
+[Windows v0.7.1 发行说明](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.7.1) · [Android v0.7.0 发行说明](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.7.0) · [历史版本](https://github.com/notbringmeaway/My2doList-updates/releases)
 
-| 平台 | v0.7.0 安装包 | 首次安装 |
+| 平台 | 最新正式版 | 首次安装 |
 | --- | --- | --- |
-| Android 8.0 及以上 | [下载 APK](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.7.0/My2doList-0.7.0.apk) | 在手机上打开 APK，按系统提示确认安装。 |
-| Windows 64 位（x64） | [下载 EXE](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.7.0/My2doList-0.7.0.exe) | 运行 EXE，安装后从桌面或开始菜单启动。 |
+| Android 8.0 及以上 | [v0.7.0 · 下载 APK](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.7.0/My2doList-0.7.0.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| Windows 64 位（x64） | [v0.7.1 · 下载 EXE](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.7.1/My2doList-0.7.1.exe) | 运行 EXE，安装后从桌面或开始菜单启动。 |
 
 已有旧版时，直接在应用中更新即可。**请勿先卸载旧版或清除应用数据**，以免丢失仅保存在本机的任务和备份。下载和更新均无需登录 GitHub，也无需手动下载 `update.json`。
 
@@ -20,9 +20,9 @@ My2doList 是一款适用于 Android 和 Windows 的待办应用。你可以用�
 点击左上角的笑脸小花，进入「设置中心 → 关于与更新」。可以开启「自动检查更新」，也可以手动点击「检查更新」。
 
 - **Android** 下载完成后，点击「安装更新」，在系统界面确认安装。
-- **Windows** 下载完成后，点击「立即重启」，或退出应用后安装。
+- **Windows** 下载完成后，点击「立即重启」。若窗口已收进托盘，右键小花选择「退出并安装更新」。
 
-检查更新不会上传待办。已配对的设备建议更新到同一版本，再编辑多重提醒或四象限顺序，避免旧版覆盖新设置。
+检查更新不会上传待办。手机和电脑可以使用不同版本，建议各自更新到上表中的最新版。Windows v0.7.1 发行页中的 APK 是供旧版手机自动升级使用的 Android v0.7.0 原包，已安装 v0.7.0 的手机无需再安装。
 
 ## 快速开始
 
@@ -95,9 +95,13 @@ v0.7.0 将任务提醒交给独立进程处理。离开主界面后，手机可�
 
 如果提醒经常延迟，点击「检查后台活动」核对耗电管理设置。展开「独立提醒进程已连接」可查看进程状态和最近退出记录。若在手机设置中强行停止了应用，请重新打开，让它重新登记提醒。
 
-### Windows 提醒
+### Windows 系统托盘与提醒
 
-请在「设置中心 → 提醒与通知」开启「允许任务提醒」，并保持应用运行。可以最小化到任务栏，退出应用后本机提醒会暂停。
+Windows v0.7.1 的安装包、快捷方式、任务栏和系统托盘都使用笑脸小花图标。请在「设置中心 → 提醒与通知」中开启「允许任务提醒」。
+
+点窗口右上角的 **×** 后，应用默认收进系统托盘，提醒和专注计时继续运行。点击托盘小花或再次打开桌面快捷方式即可恢复窗口。若看不到小花，请展开任务栏右侧的隐藏图标。
+
+右键小花选择「退出 My2doList」可彻底退出，退出后本机提醒暂停。有更新待安装时，菜单显示「退出并安装更新」。如需点 × 直接退出，可在「设置中心 → 外观与偏好」或托盘右键菜单中关闭「关闭窗口时最小化到托盘」。这项设置只保存在当前电脑上。
 
 ## 设备与同步
 
@@ -144,6 +148,7 @@ v0.7.0 将任务提醒交给独立进程处理。离开主界面后，手机可�
 
 | 版本 | 主要变化 |
 | --- | --- |
+| [v0.7.1](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.7.1) | Windows 换用笑脸小花图标，关闭窗口后可留在系统托盘，继续计时和提醒。 |
 | [v0.7.0](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.7.0) | 两端编辑贴纸时可直接查看下次提醒时间。Android 新增独立提醒进程、闹钟模式、通知栏倒计时、定时测试和本机定时记录。 |
 | [v0.6.7](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.7) | 减少操作时误选、误拖界面文字的情况，输入框和同步恢复密钥仍可复制。 |
 | [v0.6.6](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.6) | 轨道仪表加入专注模式。选择任务后点击「开始专注」，可暂停、继续或返回全部轨道。 |

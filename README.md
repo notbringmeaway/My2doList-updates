@@ -6,12 +6,12 @@ My2doList 是一款适用于 Android 和 Windows 的待办应用。你可以用�
 
 ## 下载与安装
 
-[下载最新正式版](https://github.com/notbringmeaway/My2doList-updates/releases/latest) · [查看历史版本](https://github.com/notbringmeaway/My2doList-updates/releases)
+[查看 v0.7.0 发行说明](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.7.0) · [最新正式版](https://github.com/notbringmeaway/My2doList-updates/releases/latest) · [历史版本](https://github.com/notbringmeaway/My2doList-updates/releases)
 
-| 平台 | v0.6.5 安装包 | 首次安装 |
+| 平台 | v0.7.0 安装包 | 首次安装 |
 | --- | --- | --- |
-| Android 8.0 及以上 | [下载 APK](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.6.5/My2doList-0.6.5.apk) | 在手机上打开 APK，按系统提示确认安装。 |
-| Windows 64 位（x64） | [下载 EXE](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.6.5/My2doList-0.6.5.exe) | 运行 EXE，安装后从桌面或开始菜单启动。 |
+| Android 8.0 及以上 | [下载 APK](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.7.0/My2doList-0.7.0.apk) | 在手机上打开 APK，按系统提示确认安装。 |
+| Windows 64 位（x64） | [下载 EXE](https://github.com/notbringmeaway/My2doList-updates/releases/download/v0.7.0/My2doList-0.7.0.exe) | 运行 EXE，安装后从桌面或开始菜单启动。 |
 
 已有旧版时，直接在应用中更新即可。**请勿先卸载旧版或清除应用数据**，以免丢失仅保存在本机的任务和备份。下载和更新均无需登录 GitHub，也无需手动下载 `update.json`。
 
@@ -50,7 +50,7 @@ My2doList 是一款适用于 Android 和 Windows 的待办应用。你可以用�
 | --- | --- | --- |
 | 贴纸墙 | 选择当天的重点任务 | 点击贴纸上的六个小圆点，或将任务拖到最前面，设为「今日主角」。 |
 | 时间线 | 对照多项任务的起止时间 | 「排期」使用统一日期刻度，「比例」分别显示每项任务已用和剩余的时间占比。 |
-| 轨道仪表 | 查看单项任务的倒计时 | 选择任务，查看环形轨道上的时间进度。 |
+| 轨道仪表 | 查看剩余时间或专注于一项任务 | 选中任务，点击「开始专注」。其余轨道会淡出，结束后可返回全部轨道。 |
 | 四象限 | 按重要性和紧急程度安排任务 | 在各区独立滚动，拖动任务调整顺序或优先级。 |
 
 ### 四象限与手动优先级
@@ -66,7 +66,7 @@ My2doList 是一款适用于 Android 和 Windows 的待办应用。你可以用�
 
 ## 提醒计划
 
-为任务设置截止时间后，打开「提醒计划 → 添加提醒」。每张贴纸最多可配置 12 条规则，可分别暂停、编辑或删除。点击「日程」查看预计通知时间。
+为任务设置截止时间后，打开「提醒计划 → 添加提醒」。每张贴纸最多可配置 12 条规则，可分别暂停、编辑或删除。点击「日程」查看预计通知时间。回到贴纸编辑页，「提醒计划」会显示下次提醒时间。若已关闭提醒或填写的时间有误，这里会给出提示。
 
 例如，周五 18:00 截止的课程汇报，可以设置提前 3 天的 09:00 提醒准备材料，再提前 30 分钟提醒提交。计划提醒时间分别为周二 09:00 和周五 17:30。
 
@@ -74,7 +74,30 @@ My2doList 是一款适用于 Android 和 Windows 的待办应用。你可以用�
 - **每周提醒** 适合需要持续推进的非周期任务。选择星期和时刻后，提醒会持续到任务完成或截止。周期任务则按每一期的截止时间重复提醒。
 - **同一张贴纸在同一时刻**触发多条规则时，合并为一次通知。修改截止时间后，相关提醒会重新计算。
 
-若未收到通知，进入「设置中心 → 提醒与通知」，检查「允许任务提醒」并发送测试提醒。Android 还需检查系统通知、精确闹钟权限及省电设置。Windows 端需保持应用运行。
+### Android 提醒与通知
+
+v0.7.0 将任务提醒交给独立进程处理。离开主界面后，手机可以单独恢复提醒服务。应用会提前向系统登记最近的 32 个不同提醒时间点，触发后再补充后续安排。
+
+> **重要任务建议保留最近任务卡片，并另设系统闹钟。** 在一台运行 ColorOS 17 的 OPPO 手机上，从最近任务划掉应用后，一分钟测试曾准时送达，但另一轮贴纸的五次提醒被系统推迟到同一时刻。通知栏仍显示倒计时，也有可能延迟。
+
+进入「设置中心 → 提醒与通知」，开启「允许任务提醒」，按提示允许通知和精确闹钟。两项可选设置默认关闭，开启后可能增加耗电。
+
+| 选项 | 用途 |
+| --- | --- |
+| 闹钟模式 | 请求系统按闹钟时间唤醒应用。手机可能显示闹钟图标。声音和振动仍由系统通知设置控制。 |
+| 通知栏倒计时 | 在通知栏显示下次提醒时间，发完最后一条后自动停止。关闭倒计时会保留贴纸上的提醒。 |
+
+#### 怎样检查提醒是否准时？
+
+1. 点击「立即发送测试提醒」，确认手机能显示通知。
+2. 点击「1 分钟后测试提醒」，回到桌面并锁屏。等预定时间过去后再打开应用。
+3. 在「本机定时记录」对照计划时间和实际时间。这里保留最近 5 条记录。「前台 · 刷新补发」表示打开应用后才补发。「已提交系统」表示应用已请求发送通知，横幅、声音、振动和手表转发由设备控制。
+
+如果提醒经常延迟，点击「检查后台活动」核对耗电管理设置。展开「独立提醒进程已连接」可查看进程状态和最近退出记录。若在手机设置中强行停止了应用，请重新打开，让它重新登记提醒。
+
+### Windows 提醒
+
+请在「设置中心 → 提醒与通知」开启「允许任务提醒」，并保持应用运行。可以最小化到任务栏，退出应用后本机提醒会暂停。
 
 ## 设备与同步
 
@@ -121,6 +144,9 @@ My2doList 是一款适用于 Android 和 Windows 的待办应用。你可以用�
 
 | 版本 | 主要变化 |
 | --- | --- |
+| [v0.7.0](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.7.0) | 两端编辑贴纸时可直接查看下次提醒时间。Android 新增独立提醒进程、闹钟模式、通知栏倒计时、定时测试和本机定时记录。 |
+| [v0.6.7](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.7) | 减少操作时误选、误拖界面文字的情况，输入框和同步恢复密钥仍可复制。 |
+| [v0.6.6](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.6) | 轨道仪表加入专注模式。选择任务后点击「开始专注」，可暂停、继续或返回全部轨道。 |
 | [v0.6.5](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.5) | 每天首次启动播放小花与纸飞机，当天再次启动播放铅笔。后台切回或最小化后恢复不重播。可在「外观与偏好」中关闭或重播。 |
 | [v0.6.4](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.4) | 修复手机端拖动四象限卡片时高度异常、标题消失和日期竖排的问题。 |
 | [v0.6.3](https://github.com/notbringmeaway/My2doList-updates/releases/tag/v0.6.3) | 四象限支持独立滚动、拖拽排序、手动固定及恢复智能判断。 |
